@@ -1,0 +1,10 @@
+{
+  "name": "Remix RailHR - Quản Lý Nhân Sự \u0026 Chấm Công Cung Cầu Đường",
+  "description": "Hệ thống phân tích nghiệp vụ chuyên sâu và ứng dụng di động quản lý nhân sự, phân ca tuần tra 24/7, chấm công GPS và tính lương cho Cung Cầu Đường.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
